@@ -9,5 +9,5 @@ Follow me on [Twitter](https://twitter.com/alexajoyce) for more student tech ski
 2. [Python for beginners](https://docs.microsoft.com/en-us/learn/paths/beginner-python/): Get started with Python! Learn how to create programs and projects in Python. Work with strings, lists, loops, dictionaries, and functions.
 
 ## Free Microsoft Certifications for Students
-Did you know that this academic year (22-23) you can get trained and take your Fundamentals certs in Microsoft tech completely free? Pick your cert, take the learning paths and get certified for free.
+Did you know that this academic year (22-23) you can get trained and take your Fundamentals certs in Microsoft tech completely free? Pick your cert, take the learning paths and get certified for free. Click "verify your student status" to get going.
 [Certs for Students](https://docs.microsoft.com/en-us/learn/student-hub/certifications])
