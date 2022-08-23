@@ -10,3 +10,4 @@ Follow me on [Twitter](https://twitter.com/alexajoyce) for more student tech ski
 
 ## Free Microsoft Certifications for Students
 Did you know that this academic year (22-23) you can get trained and take your Fundamentals certs in Microsoft tech completely free?
+[https://docs.microsoft.com/en-us/learn/student-hub/certifications](Certs for Students)
