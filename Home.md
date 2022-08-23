@@ -1,7 +1,7 @@
 Welcome to the TechSkills4Students wiki!
 
 # Resources for Students to Develop Tech Skills
-Tech skills are more in demand than ever and will definitely help students secure a job on graduation. Here are some resources that can help. 
+Tech skills are more in demand than ever and will definitely help higher ed students secure a job on graduation. Here are some resources that can help. 
 Follow me on [Twitter](https://twitter.com/alexajoyce) for more student tech skilling content.
 
 ## Beginner content
